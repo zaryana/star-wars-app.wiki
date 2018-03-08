@@ -1,4 +1,3 @@
-# Coding Assignment
 In this assignment, you will be building a small Angular application that displays a filterable list of characters from the movie franchise Star Wars. You will be querying data from an open API called [SWAPI (Star Wars API)](https://swapi.co/) that should give you access to all data that is needed to complete the assignment. If you are not familiar with Star Wars, don't worry, prior knowledge of the movies is not required to complete the assignment. 
 
 ## App Overview
